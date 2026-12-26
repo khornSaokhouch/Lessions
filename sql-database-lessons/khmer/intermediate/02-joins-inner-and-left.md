@@ -1,13 +1,74 @@
-# កម្រិតមធ្យម ០២: `INNER JOIN` និង `LEFT JOIN`
+# កម្រិតមធ្យម ០២: `JOIN` (`INNER JOIN` និង `LEFT JOIN`)
 
+## ពន្យល់ឱ្យងាយយល់
+
+ដោយសារទិន្នន័យត្រូវបានបំបែកតាមតារាង (`customers` និង `orders`) អ្នកតែងតែត្រូវផ្គុំពួកវាឡើងវិញពេលសួរសំណួរ—ឧទាហរណ៍៖ *"បង្ហាញការបញ្ជាទិញទាំងអស់រួមជាមួយឈ្មោះអតិថិជន"។*
+
+**`JOIN`** ដេរភ្ជាប់តារាងពីរចូលគ្នាដោយប្រើ Key ដែលត្រូវគ្នា (`orders.customer_id = customers.id`)៖
+- **`INNER JOIN`** ត្រឡប់តែ Rows ដែលមានគូត្រូវគ្នានៅ **ទាំងសងខាង**។
+- **`LEFT JOIN`** ត្រឡប់ **គ្រប់ Rows** ពីតារាងខាងឆ្វេង ទោះបីគ្មានគូនៅខាងស្តាំក៏ដោយ (ដោយដាក់ `NULL` ក្នុង Columns ដែលខ្វះ)។
+
+---
+
+## ឧទាហរណ៍ជាជំហានៗ
+
+### ឧទាហរណ៍ទី ១: `INNER JOIN` (យកតែ Rows ដែលត្រូវគ្នា)
 ```sql
--- ទាញតែអ្នកប្រើដែលមានការបញ្ជាទិញ
-SELECT users.name, orders.total
-FROM users
-INNER JOIN orders ON users.id = orders.user_id;
-
--- ទាញអ្នកប្រើទាំងអស់ ទោះបីមាន 0 ការបញ្ជាទិញក៏ដោយ
-SELECT users.name, orders.total
-FROM users
-LEFT JOIN orders ON users.id = orders.user_id;
+-- បង្ហាញការបញ្ជាទិញដែលមានអតិថិជនត្រូវគ្នា
+SELECT
+  orders.id AS order_id,
+  customers.name AS customer_name,
+  orders.total_amount
+FROM orders
+INNER JOIN customers ON orders.customer_id = customers.id;
 ```
+
+### ឧទាហរណ៍ទី ២: `LEFT JOIN` (រក្សាទុក Rows ទាំងអស់ពីតារាងឆ្វេង)
+```sql
+-- បង្ហាញអតិថិជនទាំងអស់ ទោះបីអ្នកខ្លះមិនធ្លាប់បញ្ជាទិញសោះក៏ដោយ!
+-- អតិថិជនដែលគ្មានការបញ្ជាទិញនឹងមាន NULL សម្រាប់ order_id និង total_amount
+SELECT
+  c.name AS customer_name,
+  o.id AS order_id,
+  o.total_amount
+FROM customers c
+LEFT JOIN orders o ON c.id = o.customer_id;
+```
+
+### ឧទាហរណ៍ទី ៣: ស្វែងរក Rows ដែលគ្មានគូដោយ `LEFT JOIN`
+```sql
+-- រកអតិថិជនដែលមិនធ្លាប់បញ្ជាទិញសោះ
+SELECT c.id, c.name, c.email
+FROM customers c
+LEFT JOIN orders o ON c.id = o.customer_id
+WHERE o.id IS NULL;
+```
+
+---
+
+## គោលគំនិត និងវិធានសំខាន់ៗ
+
+| ប្រភេទ Join | អ្វីដែលវាត្រឡប់ | ពេលណាគួរប្រើ |
+| :--- | :--- | :--- |
+| `INNER JOIN` | តែ Rows ដែលត្រូវគ្នាទាំងសងខាង | ទាញយកការបញ្ជាទិញជាមួយព័ត៌មានអតិថិជន |
+| `LEFT JOIN` | ទាំងអស់ពីតារាងឆ្វេង + គូពីតារាងស្តាំ | បង្ហាញអ្នកប្រើទាំងអស់ និងការបញ្ជាទិញរបស់គេ |
+| `RIGHT JOIN` | ទាំងអស់ពីតារាងស្តាំ + គូពីតារាងឆ្វេង | កម្រប្រើ (គ្រាន់តែប្តូរទីតាំងតារាងហើយប្រើ `LEFT JOIN`) |
+| **Table Aliases** | ឈ្មោះកាត់ដូចជា `customers c` និង `orders o` | ធ្វើឱ្យ Query ខ្លី និងងាយអាន |
+
+---
+
+## កំហុសដែលជួបញឹកញាប់ និងគន្លឹះ
+
+> **គន្លឹះ៖** ត្រូវបញ្ជាក់ឈ្មោះតារាង ឬ Alias ពីមុខ Column ដែលមានឈ្មោះដូចគ្នា (សរសេរ `c.id` កុំសរសេរតែ `id`)។ បើមិនដូច្នេះ SQL នឹងប្រាប់កំហុស `"ambiguous column name: id"`!
+
+> **គន្លឹះ៖** ប្រយ័ត្នពេលដាក់លក្ខខណ្ឌ `WHERE` លើតារាងខាងស្តាំក្នុង `LEFT JOIN` (ឧ. `WHERE o.total_amount > 50`)។ វានឹងបំប្លែង `LEFT JOIN` ទៅជា `INNER JOIN` ព្រោះ Rows ដែលជា `NULL` មិនឆ្លងកាត់លក្ខខណ្ឌនោះទេ!
+
+---
+
+## លំហាត់អនុវត្ត
+
+ដោយប្រើតារាង `authors` និង `books` ពីមេរៀនមធ្យម ០១៖
+1. បញ្ចូលអ្នកនិពន្ធថ្មីម្នាក់ដែលមិនទាន់បានសរសេរសៀវភៅណាមួយឡើយ។
+2. សរសេរ Query `INNER JOIN` ដើម្បីបង្ហាញចំណងជើងសៀវភៅ និងឈ្មោះអ្នកនិពន្ធ។
+3. សរសេរ Query `LEFT JOIN` ដើម្បីបង្ហាញ **អ្នកនិពន្ធទាំងអស់** និងសៀវភៅរបស់ពួកគេ (អ្នកនិពន្ធថ្មីត្រូវបង្ហាញ `NULL` នៅត្រង់ចំណងជើងសៀវភៅ)។
+4. បន្ថែម `WHERE books.id IS NULL` ដើម្បីរកអ្នកនិពន្ធដែលគ្មានសៀវភៅសោះ។

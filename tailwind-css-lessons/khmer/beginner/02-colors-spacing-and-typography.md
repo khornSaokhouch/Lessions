@@ -1,17 +1,72 @@
-# កម្រិតដំបូង ០២: ពណ៌, គម្លាត និងអក្សរ
+# កម្រិតដំបូង ០២: ពណ៌ គម្លាត និងអក្សរ (Colors, Spacing & Typography)
 
-## 1. គម្លាត (`p-*` & `m-*`)
-- `p-4` = padding គ្រប់ជ្រុង (`16px`)
-- `px-6` = padding ផ្ដេក, `py-2` = padding បញ្ឈរ
-- `mt-4` = margin លើ, `mb-2` = margin ក្រោម, `mx-auto` = ដាក់ចំកណ្តាល
+## ពន្យល់ឱ្យងាយយល់
+ការរចនាស្អាតពឹងផ្អែកលើចំណុច ៣ យ៉ាងគឺ៖ **ពណ៌ (Colors)**, **គម្លាត (Spacing)** ដើម្បីឱ្យធាតុនីមួយៗមានខ្យល់ដកដង្ហើម និង **អក្សរ (Typography)** ដើម្បីឱ្យងាយស្រួលអាន។ Tailwind ផ្តល់ជូនពណ៌ជាច្រើនកម្រិត (`slate`, `blue`, `emerald`), គម្លាតស្តង់ដារ (`p-*`, `m-*`, `space-y-*`) និងទំហំអក្សរច្បាស់លាស់។
 
-## 2. ពណ៌ (`bg-*`, `text-*`, `border-*`)
-កម្រិតពណ៌មានចាប់ពី `50` (ស្រាលបំផុត) ដល់ `950` (ដិតបំផុត)៖
-`bg-gray-100`, `text-gray-800`, `border-gray-300`, `bg-emerald-500`។
+---
 
-## 3. អក្សរ (Typography)
-- ទំហំ: `text-sm`, `text-base`, `text-xl`, `text-3xl`
-- កម្រាស់: `font-normal`, `font-semibold`, `font-bold`
+## ឧទាហរណ៍ជាជំហានៗ
+
+### ១. កម្រិតពណ៌ (`50` ដល់ `950`)
+ពណ៌នីមួយៗមានកម្រិតពី `50` (ស្រាលបំផុត) ដល់ `950` (ចាស់បំផុត)។ ពណ៌ស្រាល (`100`) ល្អសម្រាប់ផ្ទៃ ហើយពណ៌ចាស់ (`800`) ល្អសម្រាប់អក្សរ។
+
+```html
+<div class="bg-indigo-100 text-indigo-800 p-4 rounded-lg">
+  មេរៀនថ្មីត្រូវបានបើកដំណើរការហើយ!
+</div>
+```
+
+### ២. Margin (`m-*`), Padding (`p-*`) និង `space-y-*`
+- **Padding (`p`)** គឺជាគម្លាត **ខាងក្នុង** ប្រអប់។
+- **Margin (`m`)** គឺជាគម្លាត **ខាងក្រៅ** ប្រអប់។
+- **`space-y-4`** បន្ថែមគម្លាតបញ្ឈររវាងធាតុកូនដោយស្វ័យប្រវត្តិ!
+
+```html
+<article class="bg-white p-6 m-4 space-y-3">
+  <h2 class="text-2xl font-bold text-gray-900">ការរៀន Tailwind</h2>
+  <p class="text-base text-gray-600 leading-relaxed">
+    ការដាក់គម្លាតស្មើគ្នាធ្វើឱ្យទំព័រមើលទៅស្អាត និងមានរបៀបរៀបរយ។
+  </p>
+  <p class="text-sm text-gray-400">បានកែប្រែ ៥ នាទីមុន</p>
+</article>
+```
+
+### ៣. ការតម្រឹមកណ្តាលដោយប្រើ `mx-auto`
+```html
+<section class="max-w-md mx-auto p-6 bg-slate-50">
+  <h3 class="text-xl font-semibold text-slate-900">កាតនៅកណ្តាល</h3>
+  <p class="mt-2 text-slate-600">ប្រអប់នេះត្រូវបានតម្រឹមនៅកណ្តាលផ្ដេក។</p>
+</section>
+```
+
+---
+
+## តារាងសង្ខេប Colors, Spacing & Typography
+
+| ប្រភេទ | Utility | ឧទាហរណ៍ / អត្ថន័យ |
+| :--- | :--- | :--- |
+| Padding | `p-4`, `px-6`, `pt-2` | គ្រប់ជ្រុង `16px`, ឆ្វេង/ស្តាំ `24px`, ខាងលើ `8px` |
+| Margin | `m-4`, `mt-6`, `mx-auto` | គ្រប់ជ្រុង `16px`, ខាងលើ `24px`, កណ្តាលផ្ដេក |
+| គម្លាតកូន | `space-y-4`, `space-x-2` | គម្លាតរវាងធាតុបន្តបន្ទាប់គ្នា |
+| ទំហំអក្សរ | `text-sm`, `text-base`, `text-2xl` | `14px`, `16px`, `24px` |
+| កម្រាស់អក្សរ | `font-normal`, `font-semibold`, `font-bold` | `400`, `600`, `700` |
+| ការតម្រឹមអក្សរ | `text-left`, `text-center`, `text-right` | តម្រឹមឆ្វេង កណ្តាល ឬស្តាំ |
+
+---
+
+## កំហុសដែលជួបញឹកញាប់ និងគន្លឹះ
+
+> **គន្លឹះ:** ប្រើ `space-y-4` នៅលើធាតុមេ ជំនួសឱ្យការដាក់ `mb-4` លើគ្រប់ `<p>` ទាំងអស់ ដើម្បីកុំឱ្យកូដរញ៉េរញ៉ៃ។
+
+> **គន្លឹះ:** សម្រាប់អត្ថបទវែងៗ សូមបន្ថែម `leading-relaxed` (កម្ពស់បន្ទាត់ទូលាយ) និងប្រើ `text-gray-600` ជំនួសពណ៌ខ្មៅសុទ្ធ ដើម្បីកុំឱ្យឈឺភ្នែកពេលអាន។
+
+> **គន្លឹះ:** `mx-auto` ដំណើរការតែពេលធាតុនោះមានទទឹងតូចជាងធាតុមេ (ដូចជា `max-w-md` ឬ `w-64`) ប៉ុណ្ណោះ។
+
+---
 
 ## លំហាត់អនុវត្ត
-បង្កើត Card មួយដោយប្រើ `bg-white p-6 rounded-xl border border-gray-200 shadow-sm`។
+បង្កើត **Blog Post Preview**:
+1. បង្កើត `<article>` នៅកណ្តាលទំព័រដោយប្រើ `max-w-lg mx-auto p-6 bg-white space-y-3`។
+2. បន្ថែមស្លាកប្រភេទអត្ថបទតូច (`text-xs font-bold uppercase tracking-wider text-blue-600`)។
+3. បន្ថែមចំណងជើង (`text-2xl font-bold text-slate-900`)។
+4. បន្ថែមអត្ថបទសង្ខេប (`text-slate-600 leading-relaxed`)។
