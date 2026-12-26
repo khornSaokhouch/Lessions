@@ -1,6 +1,6 @@
 # Coding Lessons — Step-by-Step Study Guide (English & Khmer)
 
-Welcome! All **10 courses** in this repository follow the exact same folder structure and have **10 lessons** each (**4 Beginner + 3 Intermediate + 3 Advanced**) in both **English** and **Khmer (ភាសាខ្មែរ)**.
+Welcome! All **12 courses** in this repository follow the exact same folder structure and have **10 lessons** each (**4 Beginner + 3 Intermediate + 3 Advanced**) in both **English** and **Khmer (ភាសាខ្មែរ)**.
 
 ---
 
@@ -18,6 +18,8 @@ Lessions/
 ├── nextjs-lessons/         (english/ & khmer/ → beginner/, intermediate/, advanced/)
 ├── nodejs-lessons/         (english/ & khmer/ → beginner/, intermediate/, advanced/)
 ├── sql-database-lessons/   (english/ & khmer/ → beginner/, intermediate/, advanced/)
+├── python-lessons/         (english/ & khmer/ → beginner/, intermediate/, advanced/)
+├── docker-lessons/         (english/ & khmer/ → beginner/, intermediate/, advanced/)
 └── flutter-lessons/        (english/ & khmer/ → beginner/, intermediate/, advanced/)
 ```
 
@@ -35,7 +37,9 @@ Lessions/
 7. **Next.js**: [English](./nextjs-lessons/english/beginner/01-basics-and-setup.md) | [ភាសាខ្មែរ](./nextjs-lessons/khmer/beginner/01-basics-and-setup.md)
 8. **Node.js**: [English](./nodejs-lessons/english/beginner/01-what-is-nodejs.md) | [ភាសាខ្មែរ](./nodejs-lessons/khmer/beginner/01-what-is-nodejs.md)
 9. **SQL & PostgreSQL**: [English](./sql-database-lessons/english/beginner/01-what-is-sql-and-tables.md) | [ភាសាខ្មែរ](./sql-database-lessons/khmer/beginner/01-what-is-sql-and-tables.md)
-10. **Flutter (Mobile)**: [English](./flutter-lessons/english/beginner/01-dart-and-flutter-setup.md) | [ភាសាខ្មែរ](./flutter-lessons/khmer/beginner/01-dart-and-flutter-setup.md)
+10. **Python**: [English](./python-lessons/english/beginner/01-python-setup-and-variables.md) | [ភាសាខ្មែរ](./python-lessons/khmer/beginner/01-python-setup-and-variables.md)
+11. **Docker**: [English](./docker-lessons/english/beginner/01-what-is-docker.md) | [ភាសាខ្មែរ](./docker-lessons/khmer/beginner/01-what-is-docker.md)
+12. **Flutter (Mobile)**: [English](./flutter-lessons/english/beginner/01-dart-and-flutter-setup.md) | [ភាសាខ្មែរ](./flutter-lessons/khmer/beginner/01-dart-and-flutter-setup.md)
 
 ### Step 2: Intermediate Level (Interactive Apps & APIs)
 1. **HTML & CSS**: [English](./html-css-lessons/english/intermediate/01-box-model-margin-padding.md) | [ភាសាខ្មែរ](./html-css-lessons/khmer/intermediate/01-box-model-margin-padding.md)
@@ -47,7 +51,9 @@ Lessions/
 7. **Next.js**: [English](./nextjs-lessons/english/intermediate/01-state-and-interactivity.md) | [ភាសាខ្មែរ](./nextjs-lessons/khmer/intermediate/01-state-and-interactivity.md)
 8. **Node.js**: [English](./nodejs-lessons/english/intermediate/01-http-server-and-express.md) | [ភាសាខ្មែរ](./nodejs-lessons/khmer/intermediate/01-http-server-and-express.md)
 9. **SQL & PostgreSQL**: [English](./sql-database-lessons/english/intermediate/01-primary-and-foreign-keys.md) | [ភាសាខ្មែរ](./sql-database-lessons/khmer/intermediate/01-primary-and-foreign-keys.md)
-10. **Flutter (Mobile)**: [English](./flutter-lessons/english/intermediate/01-stateful-widget-and-navigation.md) | [ភាសាខ្មែរ](./flutter-lessons/khmer/intermediate/01-stateful-widget-and-navigation.md)
+10. **Python**: [English](./python-lessons/english/intermediate/01-files-and-exceptions.md) | [ភាសាខ្មែរ](./python-lessons/khmer/intermediate/01-files-and-exceptions.md)
+11. **Docker**: [English](./docker-lessons/english/intermediate/01-volumes-and-persistence.md) | [ភាសាខ្មែរ](./docker-lessons/khmer/intermediate/01-volumes-and-persistence.md)
+12. **Flutter (Mobile)**: [English](./flutter-lessons/english/intermediate/01-stateful-widget-and-navigation.md) | [ភាសាខ្មែរ](./flutter-lessons/khmer/intermediate/01-stateful-widget-and-navigation.md)
 
 ### Step 3: Advanced Level (Databases, Auth & Final Projects)
 1. **HTML & CSS**: [English](./html-css-lessons/english/advanced/01-semantic-html-and-seo.md) | [ភាសាខ្មែរ](./html-css-lessons/khmer/advanced/01-semantic-html-and-seo.md)
@@ -59,7 +65,9 @@ Lessions/
 7. **Next.js**: [English](./nextjs-lessons/english/advanced/01-database-with-prisma.md) | [ភាសាខ្មែរ](./nextjs-lessons/khmer/advanced/01-database-with-prisma.md)
 8. **Node.js**: [English](./nodejs-lessons/english/advanced/01-auth-jwt-and-env.md) | [ភាសាខ្មែរ](./nodejs-lessons/khmer/advanced/01-auth-jwt-and-env.md)
 9. **SQL & PostgreSQL**: [English](./sql-database-lessons/english/advanced/01-indexes-and-performance.md) | [ភាសាខ្មែរ](./sql-database-lessons/khmer/advanced/01-indexes-and-performance.md)
-10. **Flutter (Mobile)**: [English](./flutter-lessons/english/advanced/01-state-management-provider.md) | [ភាសាខ្មែរ](./flutter-lessons/khmer/advanced/01-state-management-provider.md)
+10. **Python**: [English](./python-lessons/english/advanced/01-fastapi-backend-basics.md) | [ភាសាខ្មែរ](./python-lessons/khmer/advanced/01-fastapi-backend-basics.md)
+11. **Docker**: [English](./docker-lessons/english/advanced/01-multi-stage-builds.md) | [ភាសាខ្មែរ](./docker-lessons/khmer/advanced/01-multi-stage-builds.md)
+12. **Flutter (Mobile)**: [English](./flutter-lessons/english/advanced/01-state-management-provider.md) | [ភាសាខ្មែរ](./flutter-lessons/khmer/advanced/01-state-management-provider.md)
 
 ---
 
@@ -74,4 +82,6 @@ Lessions/
 - [Next.js](./nextjs-lessons/README.md)
 - [Node.js](./nodejs-lessons/README.md)
 - [SQL & PostgreSQL](./sql-database-lessons/README.md)
+- [Python](./python-lessons/README.md)
+- [Docker](./docker-lessons/README.md)
 - [Flutter](./flutter-lessons/README.md)
