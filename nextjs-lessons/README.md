@@ -1,35 +1,39 @@
-# Next.js From Zero to Project — Study Guide
+# Next.js Study Guide (Zero to Full-Stack Project)
 
-Welcome! This folder contains a **step-by-step, beginner-friendly course** to help you learn **Next.js** (using the modern **App Router**, **TypeScript**, and **Tailwind CSS**) from scratch until you have a complete, working web application.
+Choose your language folder below. Each language is organized into **Beginner**, **Intermediate**, and **Advanced** levels.
 
----
+## Folder Structure
 
-## How to Use These Lessons
+```text
+nextjs-lessons/
+├── README.md
+├── english/
+│   ├── beginner/
+│   │   ├── 01-basics-and-setup.md
+│   │   ├── 02-pages-layouts-and-routing.md
+│   │   └── 03-components-and-tailwind.md
+│   ├── intermediate/
+│   │   ├── 01-state-and-interactivity.md
+│   │   ├── 02-data-and-api-routes.md
+│   │   └── 03-server-actions-and-loading.md
+│   └── advanced/
+│       ├── 01-database-with-prisma.md
+│       ├── 02-authentication-and-middleware.md
+│       └── 03-final-project-task-manager.md
+└── khmer/
+    ├── beginner/
+    ├── intermediate/
+    └── advanced/
+```
 
-1. Read the lessons **in order** (`lesson-01` → `lesson-06`).
-2. Type the code yourself instead of only reading—it helps your brain remember!
-3. Try the **Mini Exercise** at the end of each lesson before moving to the next one.
+## Quick Links
 
----
+### English
+- **Beginner**: [01 Basics & Setup](./english/beginner/01-basics-and-setup.md) | [02 Pages & Routing](./english/beginner/02-pages-layouts-and-routing.md) | [03 Components & Tailwind](./english/beginner/03-components-and-tailwind.md)
+- **Intermediate**: [01 State & Interactivity](./english/intermediate/01-state-and-interactivity.md) | [02 Data & API Routes](./english/intermediate/02-data-and-api-routes.md) | [03 Server Actions & Loading](./english/intermediate/03-server-actions-and-loading.md)
+- **Advanced**: [01 Database with Prisma](./english/advanced/01-database-with-prisma.md) | [02 Auth & Middleware](./english/advanced/02-authentication-and-middleware.md) | [03 Final Project](./english/advanced/03-final-project-task-manager.md)
 
-## Course Roadmap
-
-| Lesson | Topic | What You Will Learn |
-| :--- | :--- | :--- |
-| [Lesson 1](./lesson-01-basics-and-setup.md) | **Basics & Project Setup** | What Next.js is, JS/React quick cheat sheet, installing & creating your first app, folder structure |
-| [Lesson 2](./lesson-02-pages-layouts-and-routing.md) | **Pages, Layouts & Routing** | How URLs work in Next.js (`page.tsx`, `layout.tsx`), `<Link>`, and dynamic routes (`[id]`) |
-| [Lesson 3](./lesson-03-components-and-tailwind.md) | **Components, Styling & Server/Client** | Reusable UI components, props, Tailwind CSS basics, and `'use client'` |
-| [Lesson 4](./lesson-04-state-and-interactivity.md) | **State & Interactivity** | `useState`, handling clicks & forms, and rendering lists with `.map()` |
-| [Lesson 5](./lesson-05-data-and-api-routes.md) | **Data & API Routes** | Creating backend endpoints (`route.ts`) and connecting frontend to backend |
-| [Lesson 6](./lesson-06-final-project-task-manager.md) | **Final Project: Task Manager** | Put everything together to build, run, and deploy a full Task Manager app |
-
----
-
-## Checklist
-
-- [ ] Lesson 1: Basics & Project Setup
-- [ ] Lesson 2: Pages, Layouts & Routing
-- [ ] Lesson 3: Components, Styling & Server/Client
-- [ ] Lesson 4: State & Interactivity
-- [ ] Lesson 5: Data & API Routes
-- [ ] Lesson 6: Final Project Built & Running!
+### ភាសាខ្មែរ (Khmer)
+- **កម្រិតដំបូង (Beginner)**: [01 មូលដ្ឋានគ្រឹះ](./khmer/beginner/01-basics-and-setup.md) | [02 ទំព័រ និង Routing](./khmer/beginner/02-pages-layouts-and-routing.md) | [03 Components & Tailwind](./khmer/beginner/03-components-and-tailwind.md)
+- **កម្រិតមធ្យម (Intermediate)**: [01 State និងអន្តរកម្ម](./khmer/intermediate/01-state-and-interactivity.md) | [02 ទិន្នន័យ និង API](./khmer/intermediate/02-data-and-api-routes.md) | [03 Server Actions](./khmer/intermediate/03-server-actions-and-loading.md)
+- **កម្រិតខ្ពស់ (Advanced)**: [01 Database Prisma](./khmer/advanced/01-database-with-prisma.md) | [02 Auth & Middleware](./khmer/advanced/02-authentication-and-middleware.md) | [03 គម្រោងចុងក្រោយ](./khmer/advanced/03-final-project-task-manager.md)

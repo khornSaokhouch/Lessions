@@ -1,23 +1,36 @@
-# Node.js From Zero to Project — Study Guide
+# Node.js Study Guide (Zero to Backend API Project)
 
-Welcome! This folder contains a **step-by-step, beginner-friendly course** to help you learn **Node.js** from zero until you build a working **Backend REST API** project.
+Choose your language folder below. Each language is organized into **Beginner**, **Intermediate**, and **Advanced** levels.
 
----
+## Folder Structure
 
-## Course Roadmap
+```text
+nodejs-lessons/
+├── README.md
+├── english/
+│   ├── beginner/
+│   │   ├── 01-what-is-nodejs.md
+│   │   └── 02-modules-and-files.md
+│   ├── intermediate/
+│   │   ├── 01-http-server-and-express.md
+│   │   └── 02-middleware-and-error-handling.md
+│   └── advanced/
+│       ├── 01-auth-jwt-and-env.md
+│       └── 02-final-project-notes-api.md
+└── khmer/
+    ├── beginner/
+    ├── intermediate/
+    └── advanced/
+```
 
-| Lesson | Topic | What You Will Learn |
-| :--- | :--- | :--- |
-| [Lesson 1](./lesson-01-what-is-nodejs.md) | **What is Node.js & Setup** | Running JavaScript outside the browser, `node -v`, `npm init`, `package.json` |
-| [Lesson 2](./lesson-02-modules-and-files.md) | **Modules & File System (`fs`)** | Splitting code into modules and reading/writing files on your computer |
-| [Lesson 3](./lesson-03-http-server-and-express.md) | **Web Servers & Express.js** | Building a real backend server, handling `GET` & `POST` requests, returning JSON |
-| [Lesson 4](./lesson-04-final-project-notes-api.md) | **Final Project: Notes API** | Build a complete Notes REST API that saves data to a JSON file |
+## Quick Links
 
----
+### English
+- **Beginner**: [01 What is Node.js](./english/beginner/01-what-is-nodejs.md) | [02 Modules & Files](./english/beginner/02-modules-and-files.md)
+- **Intermediate**: [01 Express Server](./english/intermediate/01-http-server-and-express.md) | [02 Middleware & Errors](./english/intermediate/02-middleware-and-error-handling.md)
+- **Advanced**: [01 Auth, JWT & .env](./english/advanced/01-auth-jwt-and-env.md) | [02 Final Project: Notes API](./english/advanced/02-final-project-notes-api.md)
 
-## Checklist
-
-- [ ] Lesson 1: What is Node.js & Setup
-- [ ] Lesson 2: Modules & File System
-- [ ] Lesson 3: Web Servers & Express.js
-- [ ] Lesson 4: Final Project Built & Tested!
+### ភាសាខ្មែរ (Khmer)
+- **កម្រិតដំបូង (Beginner)**: [01 តើ Node.js ជាអ្វី](./khmer/beginner/01-what-is-nodejs.md) | [02 Modules & Files](./khmer/beginner/02-modules-and-files.md)
+- **កម្រិតមធ្យម (Intermediate)**: [01 Express Server](./khmer/intermediate/01-http-server-and-express.md) | [02 Middleware & Errors](./khmer/intermediate/02-middleware-and-error-handling.md)
+- **កម្រិតខ្ពស់ (Advanced)**: [01 Auth, JWT & .env](./khmer/advanced/01-auth-jwt-and-env.md) | [02 គម្រោងចុងក្រោយ: Notes API](./khmer/advanced/02-final-project-notes-api.md)
