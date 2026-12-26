@@ -35,6 +35,15 @@ Welcome to the **Vue.js (Vue 3 Composition API)** bilingual course! This course 
 
 ---
 
+## Homework & Answers / លំហាត់ និងចម្លើយ
+
+| Language | Homework | Answers |
+|---|---|---|
+| English | [Homework (10 Problems)](english/HOMEWORK.md) | [Answers (10 Solutions)](english/ANSWERS.md) |
+| ភាសាខ្មែរ (Khmer) | [លំហាត់ (១០ លំហាត់)](khmer/HOMEWORK.md) | [ចម្លើយ (១០ ចម្លើយ)](khmer/ANSWERS.md) |
+
+---
+
 ## Prerequisites / តម្រូវការជាមុន
 
 - Basic HTML, CSS, and JavaScript (variables, functions, arrays, objects)
